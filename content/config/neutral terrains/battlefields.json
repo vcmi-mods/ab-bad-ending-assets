@@ -55,7 +55,7 @@
 			},
 
 			{
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "enchanted",
 				"addInfo" : {
 					"spell" : "abbe_acidAmbience"
@@ -66,7 +66,7 @@
 			{
 				"type" : "MAGIC_SCHOOL_SKILL",
 				"subtype" : "water",
-				"valueType" : "INDEPENDENT_MIN",
+				"valueType" : "AT_MOST",
 				"val" : 0
 			}
 		]
