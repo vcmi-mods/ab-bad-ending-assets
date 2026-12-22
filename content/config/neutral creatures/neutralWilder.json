@@ -203,7 +203,6 @@
 			{
 				"bonus" : {
 					"type" : "NO_DISTANCE_PENALTY",
-					"icon" : "battle/actionShoot.png",
 					"description" : "No distance penalty\nRanged attacks ignore distance penalty."
 				},
 				"values" : [
