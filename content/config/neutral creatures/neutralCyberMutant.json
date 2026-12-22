@@ -21,8 +21,8 @@
 			"max" : 8,
 			"min" : 3
 		},
-		"aiValue" : 9999,
-		"fightValue" : 8888,
+		"aiValue" : 5400,
+		"fightValue" : 4800,
 		"attack" : 28,
 		"cost" : {
 			"gold" : 5000,
@@ -137,7 +137,8 @@
 			},
 			{
 				"bonus" : {
-					"type" : "HP_REGENERATION"
+					"type" : "HP_REGENERATION",
+					"description" : "Regeneration\nRestores additional HP at the start of its turn."
 				},
 				"values" : [
 					30,
@@ -154,19 +155,20 @@
 			},
 			{
 				"bonus" : {
-					"type" : "JOUSTING"
+					"type" : "JOUSTING",
+					"description" : "Jousting\nAdditional damage (%) per hex travelled."
 				},
 				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					3,
+					4,
+					5
 				]
 			}
 		]

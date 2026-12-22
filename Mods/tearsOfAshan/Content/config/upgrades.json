@@ -1,0 +1,11 @@
+{
+	"core:roc" : {
+		"upgrades" : {
+			"appendItems" : [
+				"core:thunderbird",
+				"ab-bad-ending-assets:abbe_royalRoc",
+				"tears-of-ashan:shahrokhAU"
+			]
+		}
+	}
+}

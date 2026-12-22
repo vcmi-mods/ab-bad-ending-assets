@@ -33,7 +33,7 @@
 
 		"levels" : {
 			"base" : {
-				"description" : "Progressively degrades defense of any creature.",
+				"description" : "Reduces the creature's Defense by 3 each round. This effect is cumulative.",
 				"power" : 0,
 				"cost" : 0,
 				//				"aiValue": 15,

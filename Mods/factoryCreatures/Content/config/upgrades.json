@@ -1,0 +1,10 @@
+{
+	"core:rogue" : {
+		"upgrades" : {
+			"appendItems" : [
+				"ab-bad-ending-assets:abbe_Cutthroat",
+				"factory-creatures:bandit"
+			]
+		}
+	}
+}

@@ -41,7 +41,7 @@
 				},
 				"battleEffects" : {
 					"weakenEffect" : {
-						"type" : "core:timed",
+						"type" : "ab-bad-ending-assets:earthWeaknessTimed",
 						"cumulative" : false,
 						"bonus" : {
 							"earthSusceptible" : {
@@ -57,6 +57,66 @@
 			"none" : {},
 			"basic" : {
 				"range" : "1"
+			},
+			"advanced" : {},
+			"expert" : {}
+		}
+	},
+	"abbe_earthWeakRanged" : {
+		"type" : "ability",
+		"targetType" : "CREATURE",
+		"name" : "Earth Weakness",
+		"school" : {
+			"air" : false,
+			"earth" : true,
+			"fire" : false,
+			"water" : false
+		},
+		"level" : 2,
+		"power" : 10,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"animation" : {
+			"affect" : [
+				"abbe neutral/auSurge"
+			]
+		},
+		"flags" : {
+			"negative" : true
+		},
+		"graphics" : {
+			"iconEffect" : "abbe neutral/auSurgeEffect"
+		},
+		"sounds" : {
+			"cast" : "abbe neutral/earthWeak"
+		},
+		"levels" : {
+			"base" : {
+				"description" : "Increased damage from earth.",
+				"cost" : 0,
+				"power" : 10,
+				"range" : "0",
+				"targetModifier" : {
+					"smart" : true
+				},
+				"battleEffects" : {
+					"weakenEffect" : {
+						"type" : "ab-bad-ending-assets:earthWeaknessTimed",
+						"cumulative" : false,
+						"bonus" : {
+							"earthSusceptible" : {
+								"type" : "SPELL_DAMAGE_REDUCTION",
+								"val" : -100,
+								"subtype" : "earth",
+								"duration" : "N_TURNS"
+							}
+						}
+					}
+				}
+			},
+			"none" : {},
+			"basic" : {
+				"range" : "0,1"
 			},
 			"advanced" : {},
 			"expert" : {}

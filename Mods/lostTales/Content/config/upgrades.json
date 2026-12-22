@@ -1,0 +1,10 @@
+{
+	"core:enchanter" : {
+		"upgrades" : {
+			"appendItems" : [
+				"ab-bad-ending-assets:abbe_greyEnch",
+				"the-lost-tales:greatEnchanter"
+			]
+		}
+	}
+}

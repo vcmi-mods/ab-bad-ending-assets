@@ -19,7 +19,7 @@
 				"type" : "MORE_DAMAGE_FROM_SPELL",
 				"subtype" : "lightningBolt",
 				"val" : 100,
-				"description" : "{Spell vulnerability}\nThis units gets 100% more damage from Lightning Bolt and Chain Lightning",
+				"description" : "{Spell vulnerability}\nThis unit takes double damage from Lightning Bolt and Chain Lightning",
 				"icon" : "icons/eradicate.png"
 			},
 			"chainLightingVulnerablity" : {
@@ -33,8 +33,8 @@
 			"max" : 10,
 			"min" : 5
 		},
-		"aiValue" : 1226,
-		"fightValue" : 1102,
+		"aiValue" : 1350,
+		"fightValue" : 1250,
 		"hitPoints" : 60,
 		"attack" : 22,
 		"defense" : 10,
@@ -163,6 +163,24 @@
 					40,
 					45,
 					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRISM_HEX_ATTACK_BREATH",
+					"description" : "Prismatic attack\nMelee attacks hit three extra hexes behind the target, including allies."
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
 				]
 			}
 		]

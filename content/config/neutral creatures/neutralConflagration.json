@@ -16,7 +16,7 @@
 				"type" : "MORE_DAMAGE_FROM_SPELL",
 				"subtype" : "frostRing",
 				"val" : 100,
-				"description" : "{Spell vulnerability}\nThis units gets 100% more damage from Frost Ring and Ice Bolt",
+				"description" : "{Spell vulnerability}\nThis unit takes double damage from Frost Ring and Ice Bolt",
 				"icon" : "icons/eradicate.png"
 			},
 			"iceBoltVulnerablity" : {
@@ -175,6 +175,24 @@
 					40,
 					45,
 					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CASTS",
+					"description" : "Extra casts\nAdditional spell uses."
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1
 				]
 			}
 		]

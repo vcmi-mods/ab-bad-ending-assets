@@ -1,0 +1,39 @@
+{
+	"earthWeaknessTimed" : {
+		"implements" : "spellEffect",
+		"script" : "earthWeaknessTimed",
+		"stringRegistrations" : [
+			"battleLogSingular",
+			"battleLogPlural"
+		],
+		"patches" : [],
+		"schema" : {
+			"properties" : {
+				"type" : {},
+				"indirect" : {},
+				"optional" : {},
+				"ignoreImmunity" : {
+					"type" : "boolean"
+				},
+				"chainLength" : {
+					"type" : "number"
+				},
+				"cumulative" : {
+					"type" : "boolean"
+				},
+				"battleLogSingular" : {
+					"type" : "string"
+				},
+				"battleLogPlural" : {
+					"type" : "string"
+				},
+				"bonus" : {
+					"additionalProperties" : {
+						"$ref" : "bonusInstance.json"
+					}
+				}
+			},
+			"additionalProperties" : false
+		}
+	}
+}

@@ -255,6 +255,24 @@
 					45,
 					50
 				]
+			},
+			{
+				"bonus" : {
+					"type" : "CASTS",
+					"description" : "Extra casts\nAdditional spell uses."
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
 			}
 		]
 	}

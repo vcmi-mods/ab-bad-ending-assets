@@ -1,0 +1,13 @@
+{
+	"name" : "Antagarich Burning - tears-of-ashan compatibility",
+	"description" : "Preserves alternative creature upgrades from both mods.",
+	"modType" : "Compatibility",
+	"version" : "1.0.0",
+	"depends" : [
+		"tears-of-ashan"
+	],
+	"creatures" : [
+		"config/upgrades.json"
+	],
+	"author" : "HOMM modding community"
+}

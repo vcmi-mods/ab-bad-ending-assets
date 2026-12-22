@@ -4,37 +4,6 @@
 			"nonLiving" : {
 				"type" : "NON_LIVING"
 			},
-			"fireShieldVulnerablity" : {
-				"type" : "MORE_DAMAGE_FROM_SPELL",
-				"subtype" : "fireShield",
-				"val" : 100,
-				"description" : "{Spell vulnerability}\nThis units gets 100% more damage from Fire damage spells",
-				"icon" : "icons/eradicate.png"
-			},
-			"infernoVulnerablity" : {
-				"type" : "MORE_DAMAGE_FROM_SPELL",
-				"subtype" : "inferno",
-				"val" : 100,
-				"hidden" : true
-			},
-			"fireballVulnerablity" : {
-				"type" : "MORE_DAMAGE_FROM_SPELL",
-				"subtype" : "fireball",
-				"val" : 100,
-				"hidden" : true
-			},
-			"fireWallVulnerablity" : {
-				"type" : "MORE_DAMAGE_FROM_SPELL",
-				"subtype" : "fireWall",
-				"val" : 100,
-				"hidden" : true
-			},
-			"armageddonVulnerablity" : {
-				"type" : "MORE_DAMAGE_FROM_SPELL",
-				"subtype" : "armageddon",
-				"hidden" : true,
-				"val" : 100
-			},
 			"immuneToWater" : {
 				"type" : "SPELL_DAMAGE_REDUCTION",
 				"subtype" : "water",
@@ -53,6 +22,11 @@
 				"type" : "SPELL_LIKE_ATTACK",
 				"subtype" : "iceBolt",
 				"val" : 1
+			},
+			"immuneToOffensiveFire" : {
+				"type" : "NEGATIVE_EFFECTS_IMMUNITY",
+				"subtype" : "fire",
+				"description" : "{Fire Magic Immunity}\nImmune to non-beneficial Fire Magic spells."
 			}
 		},
 		"advMapAmount" : {
@@ -214,6 +188,29 @@
 					40,
 					45,
 					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "SPELL_AFTER_ATTACK",
+					"subtype" : "slow",
+					"addInfo" : [
+						0,
+						1
+					],
+					"description" : "Slow\nChance (%) to cast Slow after a ranged attack."
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35
 				]
 			}
 		]

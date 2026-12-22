@@ -205,6 +205,24 @@
 					45,
 					50
 				]
+			},
+			{
+				"bonus" : {
+					"type" : "DOUBLE_DAMAGE_CHANCE",
+					"description" : "Double damage\nChance (%) to deal double damage."
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					5,
+					5,
+					10,
+					10,
+					15,
+					20
+				]
 			}
 		]
 	}
