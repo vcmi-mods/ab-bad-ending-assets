@@ -179,15 +179,28 @@ jobs:
       - name: Run VCMI
         if: env.VCMI_VERSION != ''
         run: |
-          PYTHONPATH=.github python3 .github/write_mod_preset.py "$MOD_NAME"
-          vcmiserver --dummy-run 2> >(tee error.log)
-          if [ ! -s error.log ]; then
-              echo "Validation OK!"
-              exit 0
-          else
-              echo "Validation failed!"
-              exit 1
-          fi
+          failed=0
+          for pair in "refugee-town:refugeetown" "the-lost-tales:losttales"; do
+            PYTHONPATH=.github python3 .github/write_mod_preset.py "$MOD_NAME"
+            python3 - "$MOD_NAME" "$pair" <<'PYTHON'
+          import json, sys
+          from pathlib import Path
+          path = Path.home() / ".config/vcmi/modSettings.json"
+          data = json.loads(path.read_text())
+          preset = data["presets"]["default"]
+          dep, sub = sys.argv[2].split(":")
+          preset["mods"].remove(dep)
+          preset["settings"].pop(dep, None)
+          preset["settings"][sys.argv[1]][sub] = False
+          path.write_text(json.dumps(data))
+          PYTHON
+            echo "Validating without ${pair%:*}"
+            vcmiserver --dummy-run >server.log 2>error.log || failed=1
+            cat server.log error.log
+            test ! -s error.log || failed=1
+            grep -F "Loading mod: OK ($MOD_NAME)" server.log || failed=1
+          done
+          exit "$failed"
 
       # Single commit so generated translations, exported metadata and migrated
       # descriptions all persist. always() so they are committed even if the
