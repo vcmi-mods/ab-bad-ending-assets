@@ -68,7 +68,7 @@
 						"bonus" : {
 							"noMorale" : {
 								"val" : -3,
-								"valueType" : "AT_LEAST",
+								"valueType" : "AT_MOST",
 								"type" : "MORALE",
 								"duration" : [
 									"UNTIL_BEING_ATTACKED",

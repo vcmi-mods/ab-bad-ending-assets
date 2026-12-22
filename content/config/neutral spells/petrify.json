@@ -40,7 +40,7 @@
 
 		"levels" : {
 			"base" : {
-				"description" : "Petrifies a group of enemies.",
+				"description" : "Deals damage to creatures surrounding the targeted hex and petrifies them. May affect allied creatures.",
 				"power" : 10,
 				"cost" : 25,
 				//				"aiValue": 15,
@@ -54,7 +54,7 @@
 					},
 					"theMainOne" : {
 						"type" : "core:timed",
-						"cumulative" : true,
+						"cumulative" : false,
 						"bonus" : {
 							"notActive" : {
 								"val" : 0,

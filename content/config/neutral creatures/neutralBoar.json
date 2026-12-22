@@ -136,6 +136,24 @@
 					45,
 					50
 				]
+			},
+			{
+				"bonus" : {
+					"type" : "JOUSTING",
+					"description" : "Jousting\nAdditional damage (%) per hex travelled."
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3
+				]
 			}
 		],
 

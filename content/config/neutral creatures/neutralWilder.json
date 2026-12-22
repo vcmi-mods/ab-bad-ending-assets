@@ -32,7 +32,7 @@
 			},
 			"earthWind&FireSideB" : {
 				"type" : "SPELL_AFTER_ATTACK",
-				"subtype" : "abbe_earthWeak",
+				"subtype" : "abbe_earthWeakRanged",
 				"val" : 100,
 				"addInfo" : [
 					1,
@@ -44,8 +44,8 @@
 			"max" : 12,
 			"min" : 5
 		},
-		"aiValue" : 1323,
-		"fightValue" : 1183,
+		"aiValue" : 1125,
+		"fightValue" : 950,
 		"hitPoints" : 50,
 		"attack" : 17,
 		"defense" : 12,
@@ -198,6 +198,24 @@
 					40,
 					45,
 					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "NO_DISTANCE_PENALTY",
+					"description" : "No distance penalty\nRanged attacks ignore distance penalty."
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
 				]
 			}
 		]

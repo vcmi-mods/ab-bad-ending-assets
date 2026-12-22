@@ -25,7 +25,7 @@
 
 		"levels" : {
 			"base" : {
-				"description" : "Harmful effects are dispelled at the start of every turn.",
+				"description" : "Harmful spell effects are dispelled at the start of every combat round.",
 				"cost" : 0,
 				"power" : 1,
 				//				"aiValue": 0,

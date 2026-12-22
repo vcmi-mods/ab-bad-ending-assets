@@ -3,9 +3,12 @@
 	"description" : "Assets for a set of maps featuring Forge.",
 	"author" : "HOMM modding community",
 	"contact" : "madaosoul@gmail.com",
-	"version" : "1.3.8",
+	"version" : "1.3.9",
 	"modType" : "Expansion",
 	"changelog" : {
+		"1.3.9" : [
+			"Continued migration to VCMI 1.8."
+		],
 		"1.3.8" : [
 			"Updated to VCMI 1.8 format"
 		],
@@ -98,6 +101,9 @@
 	"compatibility" : {
 		"min" : "1.8.0"
 	},
+	"softDepends" : [
+		"refugee-town.04modern"
+	],
 	"depends" : [
 		"asphalt-terrain"
 	],
@@ -140,7 +146,8 @@
 		"config/neutral spells/petrify.json",
 		"config/neutral spells/royalSmackdown.json",
 		"config/neutral spells/specialLvl7.json",
-		"config/neutral spells/earthWeaken.json"
+		"config/neutral spells/earthWeaken.json",
+		"config/neutral spells/corrosion.json"
 	],
 	"battlefields" : [
 		"config/neutral terrains/battlefields.json"
@@ -150,5 +157,8 @@
 	],
 	"heroes" : [
 		"config/special heroes/heroes.json"
+	],
+	"scripts" : [
+		"config/earthWeaknessScript.json"
 	]
 }

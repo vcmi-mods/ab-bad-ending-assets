@@ -8,7 +8,7 @@
 				"type" : "MORE_DAMAGE_FROM_SPELL",
 				"subtype" : "meteorShower",
 				"val" : 100,
-				"description" : "{Spell vulnerability}\nThis units gets 100% more damage from Meteor Shower",
+				"description" : "{Spell vulnerability}\nThis unit takes double damage from Meteor Shower",
 				"icon" : "icons/eradicate.png"
 			},
 			"lightingImmunity" : {
@@ -37,8 +37,8 @@
 			"max" : 10,
 			"min" : 5
 		},
-		"aiValue" : 1456,
-		"fightValue" : 1276,
+		"aiValue" : 1550,
+		"fightValue" : 1350,
 		"hitPoints" : 90,
 		"attack" : 12,
 		"defense" : 22,
@@ -166,6 +166,75 @@
 					40,
 					45,
 					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "SPELL_AFTER_ATTACK",
+					"subtype" : "abbe_corrosion1",
+					"addInfo" : [
+						0,
+						2
+					],
+					"description" : "Corrosion 1\nMelee attacks permanently reduce Defense by 1."
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					100,
+					100,
+					0,
+					0,
+					0,
+					0
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "SPELL_AFTER_ATTACK",
+					"subtype" : "abbe_corrosion2",
+					"addInfo" : [
+						0,
+						2
+					],
+					"description" : "Corrosion 2\nMelee attacks permanently reduce Defense by 2."
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					100,
+					100,
+					0,
+					0
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "SPELL_AFTER_ATTACK",
+					"subtype" : "abbe_corrosion3",
+					"addInfo" : [
+						0,
+						2
+					],
+					"description" : "Corrosion 3\nMelee attacks permanently reduce Defense by 3."
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					100,
+					100
 				]
 			}
 		]

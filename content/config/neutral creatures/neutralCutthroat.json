@@ -180,6 +180,24 @@
 					45,
 					50
 				]
+			},
+			{
+				"bonus" : {
+					"type" : "ENEMY_DEFENCE_REDUCTION",
+					"description" : "Ignore defense\nIgnores a portion (%) of enemy Defense."
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					5,
+					5,
+					10,
+					10,
+					15,
+					20
+				]
 			}
 		]
 	}

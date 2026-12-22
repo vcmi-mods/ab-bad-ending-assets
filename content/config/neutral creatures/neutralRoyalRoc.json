@@ -148,6 +148,24 @@
 					45,
 					50
 				]
+			},
+			{
+				"bonus" : {
+					"type" : "FEROCITY",
+					"description" : "Ferocity\nOne extra melee attack after killing an enemy creature in the sequence."
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					1
+				]
 			}
 		]
 	},

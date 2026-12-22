@@ -1,0 +1,13 @@
+{
+	"name" : "Antagarich Burning - the-lost-tales compatibility",
+	"description" : "Preserves alternative creature upgrades from both mods.",
+	"modType" : "Compatibility",
+	"version" : "1.0.0",
+	"depends" : [
+		"the-lost-tales"
+	],
+	"creatures" : [
+		"config/upgrades.json"
+	],
+	"author" : "HOMM modding community"
+}

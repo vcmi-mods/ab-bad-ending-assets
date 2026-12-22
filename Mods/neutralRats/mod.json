@@ -1,0 +1,17 @@
+{
+	"name" : "Antagarich Burning - neutral-rats-demo compatibility",
+	"description" : "Preserves alternative creature upgrades from both mods.",
+	"modType" : "Compatibility",
+	"version" : "1.0.0",
+	"depends" : [
+		"neutral-rats-demo"
+	],
+	"softDepends" : [
+		"factory-creatures",
+		"refugee-town.04modern"
+	],
+	"creatures" : [
+		"config/upgrades.json"
+	],
+	"author" : "HOMM modding community"
+}

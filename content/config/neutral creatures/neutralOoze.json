@@ -161,6 +161,24 @@
 					45,
 					50
 				]
+			},
+			{
+				"bonus" : {
+					"type" : "HP_REGENERATION",
+					"description" : "Regeneration\nRestores additional HP at the start of its turn."
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					5,
+					10,
+					15,
+					20,
+					25,
+					30
+				]
 			}
 		]
 	},
@@ -180,8 +198,8 @@
 			"singular" : "Bloodstone Ooze"
 		},
 
-		"aiValue" : 2800,
-		"fightValue" : 2800,
+		"aiValue" : 7500,
+		"fightValue" : 6000,
 
 		"hitPoints" : 65,
 		"attack" : 17,
@@ -321,6 +339,26 @@
 					40,
 					45,
 					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "SPELL_IMMUNITY",
+					"subtype" : "core:disruptingRay",
+					"addInfo" : 1,
+					"description" : "Disrupting Ray immunity\nImmune to Disrupting Ray."
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
 				]
 			}
 		]

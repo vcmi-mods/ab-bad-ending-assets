@@ -1,0 +1,158 @@
+{
+	"abbe_corrosion1" : {
+		"type" : "ability",
+		"targetType" : "NO_TARGET",
+		"name" : "Corrosion",
+		"level" : 0,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"flags" : {
+			"indifferent" : true,
+			"persistent" : true
+		},
+		"animation" : {
+			"affect" : [
+				"C0ACID"
+			]
+		},
+		"sounds" : {
+			"cast" : "ACID"
+		},
+		"levels" : {
+			"base" : {
+				"description" : "Permanently reduces Defense by 1. This effect is cumulative.",
+				"range" : "0",
+				"targetModifier" : {
+					"smart" : true
+				},
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"cumulative" : true,
+						"ignoreImmunity" : true,
+						"bonus" : {
+							"defense" : {
+								"type" : "PRIMARY_SKILL",
+								"subtype" : "defence",
+								"val" : -1,
+								"duration" : "PERMANENT",
+								"valueType" : "ADDITIVE_VALUE"
+							}
+						}
+					}
+				},
+				"cost" : 0,
+				"power" : 0
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		},
+		"school" : {}
+	},
+	"abbe_corrosion2" : {
+		"type" : "ability",
+		"targetType" : "NO_TARGET",
+		"name" : "Corrosion",
+		"level" : 0,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"flags" : {
+			"indifferent" : true,
+			"persistent" : true
+		},
+		"animation" : {
+			"affect" : [
+				"C0ACID"
+			]
+		},
+		"sounds" : {
+			"cast" : "ACID"
+		},
+		"levels" : {
+			"base" : {
+				"description" : "Permanently reduces Defense by 2. This effect is cumulative.",
+				"range" : "0",
+				"targetModifier" : {
+					"smart" : true
+				},
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"cumulative" : true,
+						"ignoreImmunity" : true,
+						"bonus" : {
+							"defense" : {
+								"type" : "PRIMARY_SKILL",
+								"subtype" : "defence",
+								"val" : -2,
+								"duration" : "PERMANENT",
+								"valueType" : "ADDITIVE_VALUE"
+							}
+						}
+					}
+				},
+				"cost" : 0,
+				"power" : 0
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		},
+		"school" : {}
+	},
+	"abbe_corrosion3" : {
+		"type" : "ability",
+		"targetType" : "NO_TARGET",
+		"name" : "Corrosion",
+		"level" : 0,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"flags" : {
+			"indifferent" : true,
+			"persistent" : true
+		},
+		"animation" : {
+			"affect" : [
+				"C0ACID"
+			]
+		},
+		"sounds" : {
+			"cast" : "ACID"
+		},
+		"levels" : {
+			"base" : {
+				"description" : "Permanently reduces Defense by 3. This effect is cumulative.",
+				"range" : "0",
+				"targetModifier" : {
+					"smart" : true
+				},
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"cumulative" : true,
+						"ignoreImmunity" : true,
+						"bonus" : {
+							"defense" : {
+								"type" : "PRIMARY_SKILL",
+								"subtype" : "defence",
+								"val" : -3,
+								"duration" : "PERMANENT",
+								"valueType" : "ADDITIVE_VALUE"
+							}
+						}
+					}
+				},
+				"cost" : 0,
+				"power" : 0
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		},
+		"school" : {}
+	}
+}

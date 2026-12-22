@@ -149,7 +149,8 @@
 			},
 			{
 				"bonus" : {
-					"type" : "STACKS_SPEED"
+					"type" : "STACKS_SPEED",
+					"description" : "Speed\nAdditional speed."
 				},
 				"values" : [
 					0,
@@ -162,6 +163,29 @@
 					2,
 					3,
 					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "SPELL_AFTER_ATTACK",
+					"subtype" : "weakness",
+					"addInfo" : [
+						1,
+						0
+					],
+					"description" : "Weakness\nChance (%) to cast Weakness after an attack."
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35
 				]
 			}
 		]
