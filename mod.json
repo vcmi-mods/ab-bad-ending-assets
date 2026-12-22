@@ -101,6 +101,9 @@
 	"compatibility" : {
 		"min" : "1.8.0"
 	},
+	"softDepends" : [
+		"refugee-town.04modern"
+	],
 	"depends" : [
 		"asphalt-terrain"
 	],
